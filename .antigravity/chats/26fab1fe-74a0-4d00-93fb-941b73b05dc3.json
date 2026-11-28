@@ -52,6 +52,18 @@
       "created_at": "2026-11-28T04:29:20.823Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "6e51ae3d-e54d-4878-85ed-aa04c803457c",
+      "role": "user",
+      "content": "1. Họ và tên: Trần Tuấn Minh\n2. Số điện thoại: 0963675999\n3. Đơn vị công tác: Công ty điện lực Sơn La - Tổng công ty Điện lực miền Bắc\n4. Ngày sinh: 06/11/1982\n5. Dự đoán: 102535",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-28T04:32:18.673Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
