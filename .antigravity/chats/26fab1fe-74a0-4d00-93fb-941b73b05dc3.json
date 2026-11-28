@@ -76,6 +76,18 @@
       "created_at": "2026-11-28T04:34:27.306Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "431f5460-8d5b-4f31-b568-95c99ef461bd",
+      "role": "user",
+      "content": "Go ahead with the plan.",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-28T04:34:43.408Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
